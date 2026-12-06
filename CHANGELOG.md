@@ -23,3 +23,5 @@ Everything changed since Version 1 (tagged `v1.0` in Git).
 | Configuration | City name, coordinates and weather API address typed into several files | One config file reading environment variables, with safe defaults and a documented .env.example | Vite env variables (import.meta.env), a central config module | The same build can be pointed at another city or API without editing code, which is standard production practice |
 
 | Global state | Alert state lived inside a hook, so every component got its own private copy | One Zustand store shared by the whole app, with the same hook API so no page had to change | Zustand, selectors, a custom hook as a thin wrapper, tests for the store | Any component can show or change alerts and stay in sync, with far less code than Redux |
+
+| Deployment | Ran only on a local computer | Live on Vercel; every push to GitHub redeploys automatically, and the 15 tests must pass first | Vercel, Vite production build, vercel.json rewrites, .npmrc, npm scripts | Anyone can open the project from a link, and broken code cannot be deployed by accident |
